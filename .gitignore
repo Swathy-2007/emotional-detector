@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+dataset/*
+!dataset/README.md
+models/*
+!models/README.md
+outputs/*
+!outputs/README.md
